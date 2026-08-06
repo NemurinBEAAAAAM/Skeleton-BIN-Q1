@@ -1,0 +1,15 @@
+# Ignore editor and OS files
+.DS_Store
+Thumbs.db
+
+# PHP / Web
+vendor/
+.env
+
+# Python artifacts
+__pycache__/
+*.pyc
+
+# IDE / Editor
+.vscode/
+.idea/

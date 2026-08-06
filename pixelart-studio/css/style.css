@@ -1,0 +1,31 @@
+/* pixelart-studio/css/style.css */
+/* TODO: Basisstyles für Farben, Typografie und Formulare ergänzen */
+
+:root {
+    --primary-color: #2a2a72;
+    --secondary-color: #f2c94c;
+    --bg-color: #ffffff;
+    --text-color: #222222;
+    --font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: var(--font-family);
+    background: var(--bg-color);
+    color: var(--text-color);
+}
+
+button,
+input,
+textarea {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}

@@ -1,0 +1,19 @@
+/* pixelart-studio/css/responsive.css */
+/* TODO: Media Queries für mobile Geräte und kleinere Bildschirme ergänzen */
+
+@media screen and (max-width: 900px) {
+    .gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media screen and (max-width: 600px) {
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+}
